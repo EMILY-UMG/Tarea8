@@ -1,0 +1,3 @@
+C:/Users/monte/OneDrive/Desktop/PRIMER SEMESTRE 2026/TAREA VIII/cmake-build-debug/CMakeFiles/TAREA_VIII.dir
+C:/Users/monte/OneDrive/Desktop/PRIMER SEMESTRE 2026/TAREA VIII/cmake-build-debug/CMakeFiles/edit_cache.dir
+C:/Users/monte/OneDrive/Desktop/PRIMER SEMESTRE 2026/TAREA VIII/cmake-build-debug/CMakeFiles/rebuild_cache.dir
